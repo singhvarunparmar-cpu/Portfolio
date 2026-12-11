@@ -1,17 +1,17 @@
 # Varun Singh Parmar Portfolio
 
-This is the GitHub Pages website for Varun Singh Parmar.
+GitHub Pages site for Varun Singh Parmar.
 
-## Files
-- `index.html`: portfolio content and interactive life cycle chart
-- `styles.css`: responsive styling and animation
-- `main.js`: navigation, gallery filters, image viewer and life cycle interaction
-- `assets/`: profile photo, résumé, Lit & Loved photographs and event video
+## Lit & Loved case study
 
-## Publish or update with GitHub Pages
-1. Upload the contents of this folder to the root of the `Portfolio` repository.
-2. Commit the changes to the `main` branch.
-3. Keep GitHub Pages configured to publish from `main` and `/ (root)`.
+The expanded case study is based on the MKTM503 Continuous Assessment Report, Brand the Unbranded. It covers the target audience and positioning, product assortment and price range, local raw material sourcing, small-scale production context, brand identity, packaging, channel comparison, sustainability direction, Instagram performance and project-level financial results.
 
-## Content notes
-The Lit & Loved growth stage is the status supplied for this portfolio. The life cycle curve is illustrative and is not based on supplied sales or revenue data. The new Product Management learning section is framed as reflective learning, not quantified outcomes.
+Lit & Loved is also recognised as the second-prize winner in the Brand Sell competition held by Mittal School of Business.
+
+The project report records five Instagram Reels with 5,202 total views, a best-performing Reel with 2,105 views, and 2.6K profile views in 30 days. It reports project-level cost of ₹24,773, revenue of ₹62,931, profit of ₹38,158 and profit as a share of revenue of 60.60%. These figures are presented as combined project outcomes, not individual attribution.
+
+No group member names, registration numbers, or peer ratings from the presentation are reproduced.
+
+## Deploy
+
+Upload the contents of this folder to the root of the `Portfolio` GitHub repository and keep the existing GitHub Pages source set to `main` and `/ (root)`.
