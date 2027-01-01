@@ -15,3 +15,8 @@ No group member names, registration numbers, or peer ratings from the presentati
 ## Deploy
 
 Upload the contents of this folder to the root of the `Portfolio` GitHub repository and keep the existing GitHub Pages source set to `main` and `/ (root)`.
+
+
+## Portfolio update: LKM Engineering
+
+This version includes a dedicated LKM Engineering HR Workspace case study, six Product Management learning tiles, and the latest CV at `assets/Varun_Singh_Parmar_CV_2027.pdf`.
