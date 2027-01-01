@@ -27,3 +27,6 @@ This version includes a dedicated LKM Engineering HR Workspace case study, six P
 The selected-work tile uses the supplied LKM Engineering sign-in screen. The case study covers stakeholder discovery, six role-specific access profiles, HR requests and grievance handling, goals and reviews, approvals, policies, reporting, V3.1 implementation and product-management learnings. It records ₹40,000 as payment received for the project while distinguishing the delivered prototype from a full company-wide rollout.
 
 The latest CV is linked from both résumé actions at `assets/Varun_Singh_Parmar_CV_2027.pdf`. The GDI full-adder publication entry includes its DOI and proceedings PDF link.
+
+
+Latest visual refinement: the LKM Engineering project card now uses the same large split-image featured case-study layout as Lit & Loved, with its actual sign-in screen, payment recognition, project summary, capability tags and case-study link.
